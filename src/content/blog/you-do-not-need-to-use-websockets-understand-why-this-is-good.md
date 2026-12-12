@@ -134,6 +134,10 @@ export default class extends Controller {
 
 The controller has no reconnect code. When the connection drops, the browser opens it again after the `retry` delay (300 ms in the sketch) and sends the ID of the last event it saw in a `Last-Event-ID` header. Replaying what was missed is the server's job, and the sketch skips it: it writes no event IDs, so a tab that was offline never sees what was created in the gap. The simplest fix is a table: write each change as a row with an increasing id, use that id as the event id, and on reconnect send every row after `Last-Event-ID` that the user is allowed to see before streaming new ones. Prune old rows. If a client comes back with an ID older than anything you kept, send it a `reset` event and let the page reload the list.
 
+Here it is running. The form is on the left, the list is in another page on the right, and each new transaction shows up there without a reload.
+
+![Two pages side by side: a transaction is created in the form on the left and appears at the top of the list on the right without a reload.](/blog/sse-live-transactions.gif)
+
 ## But SSE is not free
 
 SSE moves cost around instead of removing it. Four things to check before you ship it:
