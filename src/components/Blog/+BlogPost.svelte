@@ -383,6 +383,16 @@
     margin: 2rem 0;
   }
 
+  .prose :global(details) {
+    margin: 2rem 0;
+  }
+
+  .prose :global(summary) {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
   .prose :global(hr) {
     margin: 3rem 0;
     border-color: var(--line);
