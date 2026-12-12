@@ -44,12 +44,7 @@ That is the idea behind this article: choose the transport by traffic shape. If 
 
 In the browser, that one is `EventSource`: a built-in class that opens a plain GET request, keeps the response open, and fires an event in your JavaScript for each message the server writes. It reconnects by itself when the connection drops. It takes only a URL and an optional `withCredentials` flag, and it is one-way ([MDN](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events)).
 
-```text
-SSE         server ──────── events ────────▶ browser
-
-WebSocket   server ──────── frames ────────▶ browser
-            server ◀─────── frames ───────── browser
-```
+![When the server does all the talking, one lane is enough. Server-Sent Events: one plain GET carries events from server to browser, and the browser reconnects if it drops. WebSockets: an HTTP Upgrade opens both lanes, but the browser sends one listen message and then only receives notifications.](/blog/sse-vs-websocket-lanes.png)
 
 SSE gives the server one lane to the browser. WebSockets add a lane back, and the old live list left it almost empty.
 
