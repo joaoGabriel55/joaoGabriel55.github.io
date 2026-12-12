@@ -969,6 +969,8 @@ SSE covers most "push" features, not all of them. Reach for WebSockets when the 
 
 If you want to see this working before you decide anything, here is the feature as a prompt. It assumes a Rails app with a \`Transaction\` model (name, price in cents, paid), a \`TransactionsController\` with \`index\`, \`new\` and \`create\`, and a \`transactions/_transaction.html.erb\` partial. Paste it into your coding agent and keep the constraints, because they keep the result to plain SSE.
 
+**This prompt was derived from code that no AI wrote.** I, a human, wrote it by hand, like the Aztecs did, digging through the docs until it worked nicely.
+
 <details>
 <summary>Show the prompt</summary>
 
