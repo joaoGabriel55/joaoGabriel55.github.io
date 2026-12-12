@@ -108,6 +108,7 @@
     </SectionHead>
 
     <!-- A league table: ARIA roles keep the table semantics when rows become grids on small screens. -->
+    <!-- svelte-ignore a11y-no-redundant-roles -->
     <table role="table" class="w-full text-left" aria-label="Merged pull requests by repository">
       <thead role="rowgroup" class="max-md:sr-only">
         <tr role="row" class="caps text-quiet border-b border-line">
