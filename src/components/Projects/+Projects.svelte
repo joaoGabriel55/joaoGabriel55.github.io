@@ -5,6 +5,7 @@
   import savoiaStudioPreview from "../../lib/assets/projects/savoia_studio.webp";
   import notificare from "../../lib/assets/projects/notificare.svg";
   import whyClassesPreview from "../../lib/assets/projects/why_classes.webp";
+  import pifePafePreview from "../../lib/assets/projects/pife_pafe.webp";
   import SectionHead from "../Section/+SectionHead.svelte";
   import { reveal } from "../../lib/motion";
 
@@ -43,6 +44,17 @@
       link: "https://joaogabriel55.github.io/savoia-studio/",
       linkLabel: "Visit Savoia Studio",
       repository: "https://github.com/joaoGabriel55/savoia-studio",
+    },
+    {
+      title: "Pife-Pafe Sunset",
+      kind: "Live game",
+      description:
+        "Pife, a Brazilian card game, in 3D for 2 to 4 players on a seaside veranda. Build your character, bet matchsticks, and play in real time while the day turns from noon to night. On phone or desktop, in Portuguese, English, and Spanish.",
+      stack: ["React", "Three.js", "WebSocket"],
+      image: pifePafePreview,
+      link: "https://pife-pafe.vercel.app",
+      linkLabel: "Play the game",
+      repository: "https://github.com/joaoGabriel55/pife-pafe",
     },
     {
       title: "Notificare",

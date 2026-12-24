@@ -56,6 +56,7 @@ He is also a person, not just a CV. Brazilian Jiu-Jitsu, Football Manager, and d
 - **Projects** (`src/components/Projects/+Projects.svelte`, previews in `src/lib/assets/projects/`):
   - MineAtelier, his SaaS for sewing and fashion ateliers (https://mineatelier.com/), built with Rails and Hotwire. The product is in Portuguese, English, and Spanish. Closed source, so it links to the live site.
   - Savoia Studio, an open-source Rust desktop client for PostgreSQL and MySQL (https://joaogabriel55.github.io/savoia-studio/, repo github.com/joaoGabriel55/savoia-studio)
+  - Pife-Pafe Sunset, a 3D multiplayer card game in React, Three.js and WebSocket (https://pife-pafe.vercel.app, repo github.com/joaoGabriel55/pife-pafe). In Portuguese, English, and Spanish.
   - Notificare, a Rails engine on ActiveJob::Continuation, published on RubyGems
   - why-classes, a Ruby linter/refactoring tool for class over-use, on RubyGems (3,724 downloads, verified 2026-10-10)
   - Poker Estima, a live app on fly.dev
