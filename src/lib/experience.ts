@@ -21,7 +21,7 @@ export const PARENT_CLUB = "Codeminer42";
 export const ROLES: Role[] = [
   {
     company: "Codeminer42",
-    title: "Frontend Developer",
+    title: "Software Engineer",
     engagement: "employer",
     start: "2021-01",
     location: "Natal, Brazil · Hybrid",
@@ -30,6 +30,19 @@ export const ROLES: Role[] = [
     description:
       "Organised and led an internal company workshop on DevOps, covering containerisation and CI/CD pipelines, and contributed to widely used open-source projects including Rails and Axios. Also mentored colleagues in front-end development, supporting their skill growth and strengthening collaboration across the team.",
     stack: ["React", "Ruby on Rails", "Node.js"],
+  },
+  {
+    company: "Kooick",
+    title: "Fullstack Engineer",
+    engagement: "contract",
+    start: "2026-10",
+    end: "2026-12",
+    location: "United States · Remote",
+    highlight:
+      "Provisioned the AWS infrastructure as code with AWS CDK, and developed features with AI agents, documenting every technical decision as an ADR.",
+    description:
+      "Kooick automates retail inventory management with smart cabinets that use FusionAI™ computer vision and weight sensors. I developed admin and customer portal features with TypeScript, AdonisJS, and React.js, and built a feature flag system managed through both a web UI and a CLI, each with authentication. I also created a daily cron job where Claude agents, authenticated through identity federation, investigate Sentry issues in staging and production and open pull requests for developers to review and adjust. Beyond that, I wrote project-specific skills that let agents automate QA testing. The ADRs became a single source of truth that helps teams new to modern web development get up to speed faster, and AWS CDK kept environments reproducible and version-controlled.",
+    stack: ["AWS CDK", "TypeScript", "React", "AdonisJS", "Claude"],
   },
   {
     company: "CrewAI",
